@@ -2,8 +2,8 @@ import base64
 from Crypto.Cipher import AES
 from google.protobuf import message
 
-MAIN_KEY = base64.b64decode('WWcmdGMlREV1aDYlWmNeOA==')
-MAIN_IV = base64.b64decode('Nm95WkRyMjJFM3ljaGpNJQ==')
+MAIN_KEY = b'4>!?DMF*4U+:T$.4'
+MAIN_IV = b'tru1*eN!tIC.b}j~'
 
 def pad(text: bytes) -> bytes:
     padding_length = AES.block_size - (len(text) % AES.block_size)
